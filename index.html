@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>アニメキャラ投票サイト - Character Vote</title>
+    <style>
+        body { font-family: 'Georgia', serif; background: #faf0e6; text-align: center; padding: 40px; }
+        h1 { color: #d2691e; font-size: 2.2rem; }
+        .vote-container { max-width: 600px; margin: 0 auto; }
+        .character { margin: 20px 0; padding: 15px; background: white; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+        .character img { width: 150px; height: 150px; border-radius: 50%; object-fit: cover; }
+        .vote-btn { background: #d2691e; color: white; border: none; padding: 10px 20px; border-radius: 20px; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <h1>🔥 人気アニメキャラ投票</h1>
+    <div class="vote-container">
+        <div class="character">
+            <img src="https://picsum.photos/150/150" alt="キャラ1">
+            <h3>キャラクターA</h3>
+            <button class="vote-btn" onclick="alert('投票ありがとう！')">投票する</button>
+        </div>
+        <div class="character">
+            <img src="https://picsum.photos/150/150?random=2" alt="キャラ2">
+            <h3>キャラクターB</h3>
+            <button class="vote-btn" onclick="alert('投票ありがとう！')">投票する</button>
+        </div>
+    </div>
+</body>
+</html>
